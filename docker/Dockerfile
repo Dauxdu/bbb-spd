@@ -12,9 +12,9 @@ RUN addgroup -S -g 10001 bbbuser \
 WORKDIR $HOME_FOLDER/app
 
 RUN apk add --no-cache \
-    "curl=8.23.0-r0" \
-    "rsvg-convert=2.62.3-r0" \
-    "poppler-utils=25.12.0-r1"
+    "curl" \
+    "rsvg-convert" \
+    "poppler-utils"
 
 COPY --chown=10001:10001 package*.json ./
 
